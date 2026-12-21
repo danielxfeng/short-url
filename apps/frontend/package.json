@@ -16,7 +16,7 @@
     "precommit": "pnpm run lint:fix && pnpm run format && pnpm run test"
   },
   "dependencies": {
-    "@sentry/react": "^10.46.0",
+    "@sentry/react": "^11.0.0",
     "@tailwindcss/vite": "^4.2.2",
     "@tanstack/react-form": "^1.28.6",
     "@tanstack/react-query": "^5.96.2",
