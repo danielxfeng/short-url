@@ -8,7 +8,7 @@ plugins {
     kotlin("jvm") version "2.3.20"
     id("io.ktor.plugin") version "3.4.2"
     id("org.jetbrains.kotlin.plugin.serialization") version "2.3.20"
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
 }
 
 group = "dev.danielslab.shorturl"
